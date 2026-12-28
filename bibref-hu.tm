@@ -204,7 +204,12 @@
   kapcsolódó adatbázis is pontosabb lett. Itt köszönöm meg
   <with|font-shape|italic|Michael Dauscher>, <with|font-shape|italic|José
   Luis Rodríguez Blancas> és <with|font-shape|italic|Ancsin Gábor> segít®
-  megjegyzéseit.
+  megjegyzéseit, <with|font-shape|italic|Prancz Zoltán> támogatását, valamint
+  <with|font-shape|italic|Kovács Zoltán> teológiai lektor<\footnote>
+    Nem elírás \U e könyv teológia lektorát szintén Kovács Zoltánnak hívják,
+    aki a könyv szerz®jével ellentétben teológusi mesterfokozattal
+    rendelkezik. Gyakori ez a név, igaz?
+  </footnote> részletes visszajelzését és hasznos tanácsait.
 
   <chapter|Elméleti és technikai háttér>
 
@@ -320,7 +325,18 @@
   <math|\<beta\>> helyett b-t, és így tovább. Néhány görög bet¶nél kérdéses,
   hogy mi lesz az angol megfelel®, de itt rábízzuk magunkat a görög
   billenty¶zetre (<reference|gorog-angol>.<strong| >táblázat), és elfogadjuk
-  a mai modern görög felhasználók szokásait.
+  a mai modern görög felhasználók szokásait.<\footnote>
+    A görög bet¶k átírására a bibliai tudományokban, vagyis a teológiában, a
+    klasszika-filológiában és a nyelvészetben a leggyakrabban a Society of
+    Biblical Literature (SBL) átírási rendszerét alkalmazzák. Ez egyfajta
+    tudományos konszenzuson alapszik. A bibref program jelölése tehát
+    <with|font-shape|italic|eltér> ett®l, a fent ismertetett
+    programozástechnikai okokból. Felt¶n® az eltérés az \<eta\> (éta),
+    \<theta\> (théta), \<phi\> (phí), \<chi\> (khí), \<psi\> (pszí) és
+    \<omega\> (ómega) bet¶knél, melyeket a szakirodalom rendszerint ékezetes
+    latin magánhangzókkal vagy latin kett®sbet¶kkel ír
+    át.<with|font-shape|italic|(A teológiai lektor megjegyzése.)>
+  </footnote>
 
   <\big-table|<tabular|<tformat|<table|<row|<cell|<tformat|<cwith|1|-1|1|-1|par-mode|center>|<cwith|1|-1|1|-1|cell-halign|c>|<table|<row|<cell|\<alpha\>>|<cell|\<beta\>>|<cell|\<gamma\>>|<cell|\<delta\>>|<cell|<math|>\<varepsilon\>>|<cell|\<zeta\>>|<cell|\<eta\>>|<cell|\<theta\>>|<cell|\<iota\>>|<cell|\<kappa\>>|<cell|\<lambda\>>|<cell|\<mu\>>|<cell|\<nu\>>|<cell|\<xi\>>|<cell|\<omicron\>>|<cell|\<rho\>>|<cell|\<pi\>>|<cell|\<sigma\>>|<cell|\<tau\>>|<cell|\<upsilon\><math|>>|<cell|\<phi\>>|<cell|\<chi\>>|<cell|\<psi\>>|<cell|\<omega\>>>|<row|<cell|a>|<cell|b>|<cell|g>|<cell|d>|<cell|e>|<cell|z>|<cell|h>|<cell|u>|<cell|i>|<cell|k>|<cell|l>|<cell|m>|<cell|n>|<cell|j>|<cell|o>|<cell|r>|<cell|p>|<cell|s>|<cell|t>|<cell|y>|<cell|f>|<cell|x>|<cell|c>|<cell|v>>>>>>>>>>
     <label|gorog-angol>
@@ -5444,7 +5460,23 @@
   mindenesetre a névválasztás a törékenységnek er®s ellenpontja: \Rvelünk az
   Isten\Q. El®fordulhat, hogy az isteni üzenet Áház fiáról, Ezékiásról
   szólhatott, aki azután tényleg szabadítóként lépett fel apja zavaros
-  politikai tevékenysége után.
+  politikai tevékenysége után.<\footnote>
+    A 15-16.<strong| >vers pontosított fordításban:
+    <with|font-shape|slanted|\RKi aludttejet és mézet eszik, míg megtanulja a
+    gonoszt megvetni és a jót választani. Mert miel®tt e gyermek megtanulná
+    megvetni a gonoszt és a jót választani, elpusztul a föld, melynek két
+    királyától rettegsz.\Q> Ez a két vers nem csak a nehéz körülményekre
+    utal, hanem egyúttal egy id®i kijelentést is tartalmaz, amely pontosan
+    beteljesedett. Az esemény ideje Kr.<strong| >e.<strong| >735 (vagy 734).
+    Mire egy gyermek öntudatra, értelemre jut, 2-3 esztend®. Kr.<strong|
+    >e.<strong| >733-ban (vagy 732-ben) az asszír király Damaszkuszt és
+    Észak-Izraelt is lerohanta, s Izrael királya, Pekah helyett egy
+    bábkirályt emelt hatalomra. Az országrész még nem semmisült meg teljesen,
+    de asszír fennhatóság alá került. Damaszkusz viszont teljesen elpusztult.
+    A 17-25.<strong| >versek azután olyan súlyos válságot jövendölnek meg
+    Júdában is, amilyen még nem volt az ország kettészakadása óta.
+    <with|font-shape|italic|(A teológiai lektor megjegyzése.)>
+  </footnote>
 
   Joggal vet®dik fel azonban a kérdés: Mi köze ennek a konkrét üzenetnek
   Jézus fogantatásához? Távolinak t¶nik az asszociáció. Ha valaki szkeptikus
@@ -5901,7 +5933,8 @@
   legvilágosabb struktúrát mutatja, mégis egy
   <with|font-shape|italic|lehetséges> struktúrát kínál. Ha valakinek a
   2Sám-re utalás nem férne bele a számára igazolt összefüggések keretébe,
-  akkor ezt a részt is kihúzhatja a kijelentésb®l:
+  akkor \U könyvünk teológiai lektorával egyetértésben \U ezt a részt is
+  kihúzhatja a kijelentésb®l:
 
   <\session|bibref|default>
     <\unfolded-io>
@@ -22111,13 +22144,16 @@
     <associate|cli-web-lookup|<tuple|1.2|12>>
     <associate|csaladfa|<tuple|2.1.1|21>>
     <associate|feladat-mt-1-16|<tuple|2.1|24>>
+    <associate|footnote-1|<tuple|1|?>>
     <associate|footnote-1.1|<tuple|1.1|9>>
     <associate|footnote-1.2|<tuple|1.2|10>>
     <associate|footnote-1.3|<tuple|1.3|11>>
     <associate|footnote-1.4|<tuple|1.4|13>>
+    <associate|footnote-1.5|<tuple|1.5|?>>
     <associate|footnote-2.1|<tuple|2.1|20>>
     <associate|footnote-2.10|<tuple|2.10|158>>
     <associate|footnote-2.11|<tuple|2.11|158>>
+    <associate|footnote-2.12|<tuple|2.12|?>>
     <associate|footnote-2.2|<tuple|2.2|24>>
     <associate|footnote-2.3|<tuple|2.3|24>>
     <associate|footnote-2.4|<tuple|2.4|27>>
@@ -22128,13 +22164,16 @@
     <associate|footnote-2.9|<tuple|2.9|140>>
     <associate|footnote-A.1|<tuple|A.1|172>>
     <associate|footnote-A.2|<tuple|A.2|172>>
+    <associate|footnr-1|<tuple|1|?>>
     <associate|footnr-1.1|<tuple|1.1|9>>
     <associate|footnr-1.2|<tuple|1.2|10>>
     <associate|footnr-1.3|<tuple|1.3|11>>
     <associate|footnr-1.4|<tuple|1.4|13>>
+    <associate|footnr-1.5|<tuple|1.5|?>>
     <associate|footnr-2.1|<tuple|2.1|20>>
     <associate|footnr-2.10|<tuple|2.10|158>>
-    <associate|footnr-2.11|<tuple|JSCS|158>>
+    <associate|footnr-2.11|<tuple|2.11|158>>
+    <associate|footnr-2.12|<tuple|JSCS|?>>
     <associate|footnr-2.2|<tuple|2.2|24>>
     <associate|footnr-2.3|<tuple|2.3|24>>
     <associate|footnr-2.4|<tuple|2.4|27>>
