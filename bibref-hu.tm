@@ -286,23 +286,27 @@
 
   Óvakodnék attól, hogy \Rkeresztény filozófiának\Q nevezzem ezt az új
   csapást, mert vélekedésem szerint a kereszténység valódi tartalma mindig
-  csak egy parányi közösséget vonzott. De valahogy mégiscsak meg kell
-  neveznem, hogy mi az, ami más lett a görög nyelv¶ Újszövetség
-  megjelenésével. Az egészen világos, hogy az Ószövetség kihagyhatatlan,
-  mivel az Újszövetség arra épül. Az Újszövetség szerz®i az Ószövetség
-  alapján magyarázzák mindazt, ami velük történt. Kétségtelen, hogy számukra
-  az Ószövetség szentírás, Isten ihletett Szava, abból egyetlen bet¶t sem
-  szabad elvenni, és ahol lehet, a bet¶ szerinti tartalmát kell elemezni. Ez
-  különösképpen megjelenik Pál írásaiban. Pál ugyan származása szerint zsidó,
-  és nagyon alapos ószövetségi teológiát tanult, mégis újszer¶en látja az
-  isteni tervet: ® az egyike azoknak a szellemeknek, akik az Istenben való
-  hit nemzetközi alapokra helyezését tanítják. Pál kiemelked® hatást
-  gyakorolt az elmúlt kétezer év szellemtörténetére, hiszen az Ószövetséget
-  olyan kontextusba tudta helyezni, ami a világtörténelem meghatározó
-  kérdéseire elfogadható és logikus választ adott. Pál hányattatott sorsa és
-  mártírhalála \U akárcsak számos ószövetségi prófétáé \U egyszerre mutatja,
-  hogy sem a zsidók, sem a pogányok nem fogadták ®t be a f®sodorba: élete és
-  tanítása csak viszonylag kevesek számára jelentett kapaszkodót.
+  csak egy parányi közösséget vonzott.<\footnote>
+    Ezzel a véleményemmel természetesen nem vagyok egyedül. Egy izgalmas,
+    igen alapos bevezetést nyújt ad a témába Ruff Tibor <cite|Ruff2009>
+    könyvének bevezet® fejezete, ami részletesen taglalja ezt a kérdést.
+  </footnote> De valahogy mégiscsak meg kell neveznem, hogy mi az, ami más
+  lett a görög nyelv¶ Újszövetség megjelenésével. Az egészen világos, hogy az
+  Ószövetség kihagyhatatlan, mivel az Újszövetség arra épül. Az Újszövetség
+  szerz®i az Ószövetség alapján magyarázzák mindazt, ami velük történt.
+  Kétségtelen, hogy számukra az Ószövetség szentírás, Isten ihletett Szava,
+  abból egyetlen bet¶t sem szabad elvenni, és ahol lehet, a bet¶ szerinti
+  tartalmát kell elemezni. Ez különösképpen megjelenik Pál írásaiban. Pál
+  ugyan származása szerint zsidó, és nagyon alapos ószövetségi teológiát
+  tanult, mégis újszer¶en látja az isteni tervet: ® az egyike azoknak a
+  szellemeknek, akik az Istenben való hit nemzetközi alapokra helyezését
+  tanítják. Pál kiemelked® hatást gyakorolt az elmúlt kétezer év
+  szellemtörténetére, hiszen az Ószövetséget olyan kontextusba tudta
+  helyezni, ami a világtörténelem meghatározó kérdéseire elfogadható és
+  logikus választ adott. Pál hányattatott sorsa és mártírhalála \U akárcsak
+  számos ószövetségi prófétáé \U egyszerre mutatja, hogy sem a zsidók, sem a
+  pogányok nem fogadták ®t be a f®sodorba: élete és tanítása csak viszonylag
+  kevesek számára jelentett kapaszkodót.
 
   Pál analitikus Ószövetség-szemléletét mi is igyekszünk alkalmazni a
   továbbiakban, habár Pál csak egyike azoknak, akik az Újszövetség eredeti
@@ -6080,9 +6084,8 @@
   h¶tlenségér®l van szó: az Egyiptomból való kihívás után Izrael eltávolodott
   az Úrtól. Az Egyiptomból való kihívás viszont Hóseás könyvét®l függetlenül
   egy központi téma Izrael népének történetében: az a 430 év (l.<strong|
-  >2Móz 12:40), amit Egyiptomban töltöttek József generációjától Mózes
-  generációjáig, csak átmeneti volt. A cél mindig is az volt, hogy a zsidók
-  Kánaán földjén lakjanak.
+  >2Móz 12:40), amit Egyiptomban töltöttek Mózes generációjáig, csak átmeneti
+  volt. A cél mindig is az volt, hogy a zsidók Kánaán földjén lakjanak.
 
   Lehet, hogy Máté is ezzel a gondolattal igyekszik továbbgörgetni a
   történetet. Az isteni gyermek és családjának Egyiptomba menekítése csak
@@ -6419,7 +6422,11 @@
   családja letelepszik, nagyon titkosan el®rejelzett hely. Isten megmondta
   el®re, de feltárni senki sem tudta. Csak akkor és ott lett világos, amikor
   Isten fellebbentette a fátylat az évszázadokig takargatott rejtvény
-  megoldásáról.
+  megoldásáról.<\footnote>
+    Az ebben a szakaszban közölt elmélet természetesen nem kizárólag saját
+    okfejtés. Több bibliamagyarázó írás erre jut, például a <cite|RUF>
+    bibliakiadás lábjegyzete vagy Vankó Zsuzsa <cite|Vanko2019> tanulmánya.
+  </footnote>
 
   <subsection|Bemerít® János>
 
@@ -6641,8 +6648,8 @@
   beszél is, és amit mond \U az Ž ígéretei \U prioritást élveznek. Minden,
   amit Isten mond, még ha hihetetlen is, beteljesül.
 
-  A 40 napos próba bizonyára a zsidók 40 éves próbatételére utal vissza, amit
-  az 5Móz 8:2 is alátámaszt:
+  A 40 napos próba vélhet®en a zsidók 40 éves próbatételére utal vissza, amit
+  az idézet el®tt álló igevers, az 5Móz 8:2 is alátámasztani látszik:
 
   <\session|bibref|default>
     <\unfolded-io>
@@ -7132,13 +7139,28 @@
   beszámolót). Most ismét el®jön János, de már nem annyira szókimondó
   pozícióban.
 
-  Ugyanis Jánost id®közben elfogják (4:12). Lehet, hogy az is szerepet
-  játszott ebben, hogy még az akkori \Rnegyedes fejedelem\Q-re, Heródesre is
-  éles kritikát mért (l.<strong| >14:4). (Ez egy másik Heródes, nem a
-  gyerekgyilkos, ® már meghalt, de ez a másik se makulátlan.) Ebben a
-  helyzetben hirtelen csend lesz egész Júdeában; úgy t¶nik, Isten hangja
-  elnémul: a gonoszság és a sötétség er®t vesz az igazságon és a
-  világosságon.
+  Ugyanis Jánost id®közben elfogják (4:12). Minden bizonnyal lényeges
+  szerepet játszott ebben, hogy még az akkori \Rnegyedes fejedelem\Q-re,
+  Heródesre is éles kritikát mért (l.<strong| >14:4). (Ez egy másik Heródes,
+  nem a gyerekgyilkos, ® már meghalt, de ez a másik se makulátlan.<\footnote>
+    A pontosság kedvéért röviden felsoroljuk a kor Heródes nev¶ történelmi
+    szerepl®it: <with|font-shape|italic|Nagy Heródes> (Kr.<strong|
+    >e.<strong| >37\U4) a gyermekgyilkosságok és sok más gonoszság
+    végrehajtója; a halála után a Római Birodalom a végrendeletét és
+    Augusztusz császár jóváhagyását követ®en három részre osztotta
+    királyságát a fiai között. <with|font-shape|italic|Heródes Antipász>
+    (Kr.<strong| >e.<strong| >4\UKr.<strong| >u.<strong| >39) kapta meg
+    Galileát és Perea vidékét (a Jordántól keletre es® területet) negyedes
+    fejedelemségként. Testvére, <with|font-shape|italic|Heródes Fülöp>
+    (Kr.<strong| >e.<strong| >4\UKr.<strong| >u.<strong| >34) a királyság
+    északi-keleti területeit (Itureát és Trachonitiszt) kapta. A harmadik
+    fiú, <with|font-shape|italic|Heródes Arkhelaosz> (Kr.<strong| >e.<strong|
+    >4\UKr.<strong| >u.<strong| >6) Júdeát, Szamáriát és Idumeát kapta
+    (kés®bb ®t elmozdították, és Júdea római helytartó irányítása alá
+    került). <with|font-shape|italic|(A teológiai lektor megjegyzése.)>
+  </footnote>) Ebben a helyzetben hirtelen csend lesz egész Júdeában; úgy
+  t¶nik, Isten hangja elnémul: a gonoszság és a sötétség er®t vesz az
+  igazságon és a világosságon.
 
   Lényegében ekkor lép fel Jézus mint tanító. János börtönbe kerül, és nem is
   jut ki onnét többet, hanem egy nagyzoló buli szörny¶ fénypontjaként
@@ -21680,7 +21702,7 @@
   \;
 
   <\bibliography|bib|tm-plain|bibref-hu>
-    <\bib-list|14>
+    <\bib-list|16>
       <bibitem*|1><label|bib-Benyik1996>Benyik György.
       <newblock><with|font-shape|italic|Az újszövetségi Szentírás keletkezés-
       és kutatástörténete, második kötet>. <newblock>JATEPress,
@@ -21727,8 +21749,8 @@
 
       <bibitem*|10><label|bib-Menken1996>Maarten<nbsp>J.<nbsp>J.<nbsp>Menken.
       <newblock>The origin of the Old Testament quotation in John 7:38.
-      <newblock><with|font-shape|italic|Novum Testamentum>, (2):160\U175,
-      1996.<newblock>
+      <newblock><with|font-shape|italic|Novum Testamentum>,
+      XXXVIII(2):160\U175, 1996.<newblock>
 
       <bibitem*|11><label|bib-Perry2013>Andrew Perry. <newblock>Did the NT
       writers \Pquote\Q the Septuagint? <newblock><with|font-shape|italic|Christadelphian
@@ -21747,6 +21769,15 @@
       <bibitem*|14><label|bib-SWORD>The CrossWire Bible Society.
       <newblock>The SWORD project, version 1.9.0.
       <newblock><slink|http://crosswire.org/>, 2020.<newblock>
+
+      <bibitem*|15><label|bib-Ruff2009>Ruff Tibor.
+      <newblock><with|font-shape|italic|Az Újszövetség és a Tóra>.
+      <newblock>Jószöveg M¶hely, 2009.<newblock>
+
+      <bibitem*|16><label|bib-Vanko2019>Vankó Zsuzsa.
+      <newblock><with|font-shape|italic|A szabadító jövetele. Messiási
+      ígéretek a Bibliában, második kötet>. <newblock>Spalding Alapítvány,
+      2019.<newblock>
     </bib-list>
   </bibliography>
 
@@ -21766,11 +21797,11 @@
   <\collection>
     <associate|Herodes-verengzese|<tuple|2.1.5|34>>
     <associate|Immanuel-jovendoles|<tuple|2.1.2|24>>
-    <associate|Janos-7-38|<tuple|2.5|141>>
+    <associate|Janos-7-38|<tuple|2.5|139>>
     <associate|Jezus-szuletese|<tuple|2.1.3|30>>
-    <associate|Kajafas-profeciaja|<tuple|2.4.7|144>>
+    <associate|Kajafas-profeciaja|<tuple|2.4.7|142>>
     <associate|Mt-12-18-alg|<tuple|2.6|57>>
-    <associate|akit-atszurtak|<tuple|2.4.11|152>>
+    <associate|akit-atszurtak|<tuple|2.4.11|150>>
     <associate|auto-1|<tuple|?|5>>
     <associate|auto-10|<tuple|1.1|12>>
     <associate|auto-100|<tuple|2.1.14|54>>
@@ -21783,7 +21814,7 @@
     <associate|auto-107|<tuple|2.1.16|60>>
     <associate|auto-108|<tuple|Máté|60>>
     <associate|auto-109|<tuple|Jónás|60>>
-    <associate|auto-11|<tuple|1.2|12>>
+    <associate|auto-11|<tuple|1.2|13>>
     <associate|auto-110|<tuple|2.1.17|61>>
     <associate|auto-111|<tuple|2.1.18|62>>
     <associate|auto-112|<tuple|Máté|63>>
@@ -21907,7 +21938,7 @@
     <associate|auto-22|<tuple|bibref-parancs|20>>
     <associate|auto-220|<tuple|Codex|108>>
     <associate|auto-221|<tuple|Codex|108>>
-    <associate|auto-222|<tuple|2.3|108>>
+    <associate|auto-222|<tuple|2.3|109>>
     <associate|auto-223|<tuple|2.3.1|109>>
     <associate|auto-224|<tuple|Lukács|109>>
     <associate|auto-225|<tuple|Lukács|109>>
@@ -21915,7 +21946,7 @@
     <associate|auto-227|<tuple|3Mózes|109>>
     <associate|auto-228|<tuple|2.3.2|110>>
     <associate|auto-229|<tuple|Lukács|110>>
-    <associate|auto-23|<tuple|2.1.1|21>>
+    <associate|auto-23|<tuple|2.1.1|20>>
     <associate|auto-230|<tuple|Ézsaiás|112>>
     <associate|auto-231|<tuple|bibref-parancs|112>>
     <associate|auto-232|<tuple|2.3.3|112>>
@@ -21926,7 +21957,7 @@
     <associate|auto-237|<tuple|Zsoltárok|114>>
     <associate|auto-238|<tuple|Lukács|114>>
     <associate|auto-239|<tuple|Lukács|115>>
-    <associate|auto-24|<tuple|Python|24>>
+    <associate|auto-24|<tuple|Python|23>>
     <associate|auto-240|<tuple|5Mózes|115>>
     <associate|auto-241|<tuple|2.3.4|115>>
     <associate|auto-242|<tuple|Lukács|115>>
@@ -21957,103 +21988,103 @@
     <associate|auto-265|<tuple|Zsoltárok|118>>
     <associate|auto-266|<tuple|2.3.6|126>>
     <associate|auto-267|<tuple|Lukács|126>>
-    <associate|auto-268|<tuple|Ézsaiás|127>>
+    <associate|auto-268|<tuple|Ézsaiás|126>>
     <associate|auto-269|<tuple|bibref-parancs|127>>
     <associate|auto-27|<tuple|Ézsaiás|24>>
-    <associate|auto-270|<tuple|2.4|129>>
-    <associate|auto-271|<tuple|2.4|131>>
-    <associate|auto-272|<tuple|2.4.1|132>>
-    <associate|auto-273|<tuple|János|132>>
-    <associate|auto-274|<tuple|Ézsaiás|132>>
-    <associate|auto-275|<tuple|2.4.2|134>>
-    <associate|auto-276|<tuple|János|134>>
-    <associate|auto-277|<tuple|Zsoltárok|134>>
-    <associate|auto-278|<tuple|2.4.3|135>>
-    <associate|auto-279|<tuple|2.4.4|137>>
+    <associate|auto-270|<tuple|2.4|128>>
+    <associate|auto-271|<tuple|2.4|129>>
+    <associate|auto-272|<tuple|2.4.1|130>>
+    <associate|auto-273|<tuple|János|130>>
+    <associate|auto-274|<tuple|Ézsaiás|131>>
+    <associate|auto-275|<tuple|2.4.2|132>>
+    <associate|auto-276|<tuple|János|132>>
+    <associate|auto-277|<tuple|Zsoltárok|132>>
+    <associate|auto-278|<tuple|2.4.3|133>>
+    <associate|auto-279|<tuple|2.4.4|135>>
     <associate|auto-28|<tuple|Máté|24>>
-    <associate|auto-280|<tuple|János|137>>
-    <associate|auto-281|<tuple|Zsoltárok|137>>
-    <associate|auto-282|<tuple|János|137>>
-    <associate|auto-283|<tuple|Ézsaiás|137>>
-    <associate|auto-284|<tuple|2.4.5|139>>
-    <associate|auto-285|<tuple|Strong-szám|140>>
-    <associate|auto-286|<tuple|SWORD|140>>
-    <associate|auto-287|<tuple|bibref-parancs|140>>
-    <associate|auto-288|<tuple|2.5|141>>
+    <associate|auto-280|<tuple|János|135>>
+    <associate|auto-281|<tuple|Zsoltárok|135>>
+    <associate|auto-282|<tuple|János|135>>
+    <associate|auto-283|<tuple|Ézsaiás|135>>
+    <associate|auto-284|<tuple|2.4.5|137>>
+    <associate|auto-285|<tuple|Strong-szám|138>>
+    <associate|auto-286|<tuple|SWORD|138>>
+    <associate|auto-287|<tuple|bibref-parancs|138>>
+    <associate|auto-288|<tuple|2.5|139>>
     <associate|auto-29|<tuple|2.1|25>>
-    <associate|auto-290|<tuple|GreekCNTR|141>>
-    <associate|auto-291|<tuple|bibref-parancs|141>>
-    <associate|auto-292|<tuple|2.4.6|142>>
-    <associate|auto-293|<tuple|János|144>>
-    <associate|auto-294|<tuple|Zsoltárok|144>>
-    <associate|auto-295|<tuple|2.4.7|144>>
-    <associate|auto-296|<tuple|Makkabeus-felkelés|145>>
-    <associate|auto-297|<tuple|bibref-parancs|145>>
-    <associate|auto-298|<tuple|bibref-parancs|145>>
-    <associate|auto-299|<tuple|SWORD|145>>
+    <associate|auto-290|<tuple|GreekCNTR|139>>
+    <associate|auto-291|<tuple|bibref-parancs|139>>
+    <associate|auto-292|<tuple|2.4.6|140>>
+    <associate|auto-293|<tuple|János|142>>
+    <associate|auto-294|<tuple|Zsoltárok|142>>
+    <associate|auto-295|<tuple|2.4.7|142>>
+    <associate|auto-296|<tuple|Makkabeus-felkelés|143>>
+    <associate|auto-297|<tuple|bibref-parancs|143>>
+    <associate|auto-298|<tuple|bibref-parancs|143>>
+    <associate|auto-299|<tuple|SWORD|143>>
     <associate|auto-3|<tuple|2|7>>
-    <associate|auto-300|<tuple|2.4.8|147>>
-    <associate|auto-301|<tuple|János|147>>
-    <associate|auto-302|<tuple|Zakariás|147>>
-    <associate|auto-303|<tuple|2.4.9|148>>
-    <associate|auto-304|<tuple|Ézsaiás|148>>
-    <associate|auto-305|<tuple|János|148>>
-    <associate|auto-306|<tuple|Ézsaiás|149>>
-    <associate|auto-307|<tuple|János|149>>
-    <associate|auto-308|<tuple|bibref-parancs|150>>
-    <associate|auto-309|<tuple|2.4.10|151>>
+    <associate|auto-300|<tuple|2.4.8|145>>
+    <associate|auto-301|<tuple|János|145>>
+    <associate|auto-302|<tuple|Zakariás|145>>
+    <associate|auto-303|<tuple|2.4.9|146>>
+    <associate|auto-304|<tuple|Ézsaiás|146>>
+    <associate|auto-305|<tuple|János|146>>
+    <associate|auto-306|<tuple|Ézsaiás|147>>
+    <associate|auto-307|<tuple|János|147>>
+    <associate|auto-308|<tuple|bibref-parancs|148>>
+    <associate|auto-309|<tuple|2.4.10|149>>
     <associate|auto-31|<tuple|GreekCNTR|25>>
-    <associate|auto-310|<tuple|János|151>>
-    <associate|auto-311|<tuple|Zsoltárok|151>>
-    <associate|auto-312|<tuple|János|151>>
-    <associate|auto-313|<tuple|Zsoltárok|151>>
-    <associate|auto-314|<tuple|2.4.11|152>>
-    <associate|auto-315|<tuple|János|152>>
-    <associate|auto-316|<tuple|Zsoltárok|152>>
-    <associate|auto-317|<tuple|János|153>>
-    <associate|auto-318|<tuple|Zsoltárok|154>>
-    <associate|auto-319|<tuple|János|154>>
+    <associate|auto-310|<tuple|János|149>>
+    <associate|auto-311|<tuple|Zsoltárok|149>>
+    <associate|auto-312|<tuple|János|149>>
+    <associate|auto-313|<tuple|Zsoltárok|149>>
+    <associate|auto-314|<tuple|2.4.11|150>>
+    <associate|auto-315|<tuple|János|150>>
+    <associate|auto-316|<tuple|Zsoltárok|150>>
+    <associate|auto-317|<tuple|János|151>>
+    <associate|auto-318|<tuple|Zsoltárok|152>>
+    <associate|auto-319|<tuple|János|152>>
     <associate|auto-32|<tuple|Strong-szám|25>>
-    <associate|auto-320|<tuple|2Mózes|155>>
-    <associate|auto-321|<tuple|János|155>>
-    <associate|auto-322|<tuple|Zakariás|156>>
-    <associate|auto-323|<tuple|2.4.12|157>>
-    <associate|auto-324|<tuple|2.5|158>>
-    <associate|auto-325|<tuple|JSCS|158>>
-    <associate|auto-326|<tuple|2.5|159>>
-    <associate|auto-327|<tuple|deuterokanonikus könyvek|159>>
-    <associate|auto-328|<tuple|A|161>>
-    <associate|auto-329|<tuple|A.1|161>>
+    <associate|auto-320|<tuple|2Mózes|153>>
+    <associate|auto-321|<tuple|János|153>>
+    <associate|auto-322|<tuple|Zakariás|154>>
+    <associate|auto-323|<tuple|2.4.12|155>>
+    <associate|auto-324|<tuple|2.5|156>>
+    <associate|auto-325|<tuple|JSCS|156>>
+    <associate|auto-326|<tuple|2.5|157>>
+    <associate|auto-327|<tuple|deuterokanonikus könyvek|157>>
+    <associate|auto-328|<tuple|A|159>>
+    <associate|auto-329|<tuple|A.1|159>>
     <associate|auto-33|<tuple|papirusz|25>>
-    <associate|auto-330|<tuple|Strong-szám|161>>
-    <associate|auto-331|<tuple|bibref-parancs|162>>
-    <associate|auto-332|<tuple|bibref-parancs|162>>
-    <associate|auto-333|<tuple|bibref-parancs|162>>
-    <associate|auto-334|<tuple|A.2|164>>
-    <associate|auto-335|<tuple|A.1|164>>
-    <associate|auto-336|<tuple|bibref-parancs|165>>
-    <associate|auto-337|<tuple|A.3|165>>
-    <associate|auto-338|<tuple|bibref-parancs|165>>
-    <associate|auto-339|<tuple|A.3.1|167>>
+    <associate|auto-330|<tuple|Strong-szám|159>>
+    <associate|auto-331|<tuple|bibref-parancs|160>>
+    <associate|auto-332|<tuple|bibref-parancs|160>>
+    <associate|auto-333|<tuple|bibref-parancs|160>>
+    <associate|auto-334|<tuple|A.2|162>>
+    <associate|auto-335|<tuple|A.1|162>>
+    <associate|auto-336|<tuple|bibref-parancs|163>>
+    <associate|auto-337|<tuple|A.3|163>>
+    <associate|auto-338|<tuple|bibref-parancs|163>>
+    <associate|auto-339|<tuple|A.3.1|165>>
     <associate|auto-34|<tuple|Codex|25>>
-    <associate|auto-340|<tuple|A.2|167>>
-    <associate|auto-341|<tuple|A.3|168>>
-    <associate|auto-342|<tuple|A.4|168>>
-    <associate|auto-343|<tuple|A.4|169>>
-    <associate|auto-344|<tuple|bibref-parancs|170>>
-    <associate|auto-345|<tuple|A.5|170>>
-    <associate|auto-346|<tuple|bibref-parancs|170>>
-    <associate|auto-347|<tuple|Makkabuesok könyvei|172>>
-    <associate|auto-348|<tuple|A.5|173>>
-    <associate|auto-349|<tuple|A.6|174>>
+    <associate|auto-340|<tuple|A.2|165>>
+    <associate|auto-341|<tuple|A.3|166>>
+    <associate|auto-342|<tuple|A.4|166>>
+    <associate|auto-343|<tuple|A.4|167>>
+    <associate|auto-344|<tuple|bibref-parancs|168>>
+    <associate|auto-345|<tuple|A.5|168>>
+    <associate|auto-346|<tuple|bibref-parancs|168>>
+    <associate|auto-347|<tuple|Makkabuesok könyvei|170>>
+    <associate|auto-348|<tuple|A.5|171>>
+    <associate|auto-349|<tuple|A.6|172>>
     <associate|auto-35|<tuple|Codex|25>>
-    <associate|auto-350|<tuple|A.7|175>>
-    <associate|auto-351|<tuple|A.8|175>>
-    <associate|auto-352|<tuple|A.6|177>>
-    <associate|auto-353|<tuple|bibref-parancs|177>>
-    <associate|auto-354|<tuple|A.7|178>>
-    <associate|auto-355|<tuple|A.7|181>>
-    <associate|auto-356|<tuple|A.7|183>>
+    <associate|auto-350|<tuple|A.7|173>>
+    <associate|auto-351|<tuple|A.8|173>>
+    <associate|auto-352|<tuple|A.6|175>>
+    <associate|auto-353|<tuple|bibref-parancs|175>>
+    <associate|auto-354|<tuple|A.7|176>>
+    <associate|auto-355|<tuple|A.7|179>>
+    <associate|auto-356|<tuple|A.7|181>>
     <associate|auto-36|<tuple|Codex|25>>
     <associate|auto-37|<tuple|Codex|25>>
     <associate|auto-38|<tuple|Codex|25>>
@@ -22124,88 +22155,96 @@
     <associate|auto-97|<tuple|Mikeás|51>>
     <associate|auto-98|<tuple|Máté|53>>
     <associate|auto-99|<tuple|2Mózes|54>>
-    <associate|betuhelyes|<tuple|A.5|170>>
-    <associate|bib-Benyik1996|<tuple|1|183>>
-    <associate|bib-Bunning2022|<tuple|2|183>>
-    <associate|bib-Csia|<tuple|3|183>>
-    <associate|bib-Deut|<tuple|8|183>>
-    <associate|bib-LeskovecRajamaranUllman2014|<tuple|6|183>>
-    <associate|bib-MTA1993|<tuple|9|183>>
-    <associate|bib-Menken1996|<tuple|10|183>>
-    <associate|bib-Perry2013|<tuple|11|183>>
-    <associate|bib-PfisterGreuel2007|<tuple|12|183>>
-    <associate|bib-RUF|<tuple|7|183>>
-    <associate|bib-SWORD|<tuple|14|183>>
-    <associate|bib-Strong1890|<tuple|13|183>>
-    <associate|bib-VriesKarrer2013|<tuple|4|183>>
-    <associate|bib-bibref-jscs|<tuple|5|183>>
+    <associate|betuhelyes|<tuple|A.5|168>>
+    <associate|bib-Benyik1996|<tuple|1|181>>
+    <associate|bib-Bunning2022|<tuple|2|181>>
+    <associate|bib-Csia|<tuple|3|181>>
+    <associate|bib-Deut|<tuple|8|181>>
+    <associate|bib-LeskovecRajamaranUllman2014|<tuple|6|181>>
+    <associate|bib-MTA1993|<tuple|9|181>>
+    <associate|bib-Menken1996|<tuple|10|181>>
+    <associate|bib-Perry2013|<tuple|11|181>>
+    <associate|bib-PfisterGreuel2007|<tuple|12|181>>
+    <associate|bib-RUF|<tuple|7|181>>
+    <associate|bib-Ruff2009|<tuple|15|181>>
+    <associate|bib-SWORD|<tuple|14|181>>
+    <associate|bib-Strong1890|<tuple|13|181>>
+    <associate|bib-Vanko2019|<tuple|16|181>>
+    <associate|bib-VriesKarrer2013|<tuple|4|181>>
+    <associate|bib-bibref-jscs|<tuple|5|181>>
     <associate|bibref-diagram-desktop|<tuple|2.2|29>>
     <associate|bj-bortonben|<tuple|2.1.13|51>>
-    <associate|cli-web-lookup|<tuple|1.2|12>>
-    <associate|csaladfa|<tuple|2.1.1|21>>
-    <associate|feladat-mt-1-16|<tuple|2.1|24>>
-    <associate|footnote-1|<tuple|1|?>>
+    <associate|cli-web-lookup|<tuple|1.2|13>>
+    <associate|csaladfa|<tuple|2.1.1|20>>
+    <associate|feladat-mt-1-16|<tuple|2.1|23>>
+    <associate|footnote-1|<tuple|1|7>>
     <associate|footnote-1.1|<tuple|1.1|9>>
     <associate|footnote-1.2|<tuple|1.2|10>>
-    <associate|footnote-1.3|<tuple|1.3|11>>
-    <associate|footnote-1.4|<tuple|1.4|13>>
-    <associate|footnote-1.5|<tuple|1.5|?>>
+    <associate|footnote-1.3|<tuple|1.3|10>>
+    <associate|footnote-1.4|<tuple|1.4|10>>
+    <associate|footnote-1.5|<tuple|1.5|11>>
+    <associate|footnote-1.6|<tuple|1.6|13>>
     <associate|footnote-2.1|<tuple|2.1|20>>
-    <associate|footnote-2.10|<tuple|2.10|158>>
-    <associate|footnote-2.11|<tuple|2.11|158>>
-    <associate|footnote-2.12|<tuple|2.12|?>>
-    <associate|footnote-2.2|<tuple|2.2|24>>
+    <associate|footnote-2.10|<tuple|2.10|97>>
+    <associate|footnote-2.11|<tuple|2.11|138>>
+    <associate|footnote-2.12|<tuple|2.12|156>>
+    <associate|footnote-2.13|<tuple|2.13|156>>
+    <associate|footnote-2.14|<tuple|2.14|?>>
+    <associate|footnote-2.2|<tuple|2.2|23>>
     <associate|footnote-2.3|<tuple|2.3|24>>
-    <associate|footnote-2.4|<tuple|2.4|27>>
+    <associate|footnote-2.4|<tuple|2.4|26>>
     <associate|footnote-2.5|<tuple|2.5|28>>
-    <associate|footnote-2.6|<tuple|2.6|36>>
-    <associate|footnote-2.7|<tuple|2.7|37>>
-    <associate|footnote-2.8|<tuple|2.8|97>>
-    <associate|footnote-2.9|<tuple|2.9|140>>
-    <associate|footnote-A.1|<tuple|A.1|172>>
-    <associate|footnote-A.2|<tuple|A.2|172>>
-    <associate|footnr-1|<tuple|1|?>>
+    <associate|footnote-2.6|<tuple|2.6|28>>
+    <associate|footnote-2.7|<tuple|2.7|36>>
+    <associate|footnote-2.8|<tuple|2.8|37>>
+    <associate|footnote-2.9|<tuple|2.9|38>>
+    <associate|footnote-A.1|<tuple|A.1|170>>
+    <associate|footnote-A.2|<tuple|A.2|170>>
+    <associate|footnr-1|<tuple|1|7>>
     <associate|footnr-1.1|<tuple|1.1|9>>
     <associate|footnr-1.2|<tuple|1.2|10>>
-    <associate|footnr-1.3|<tuple|1.3|11>>
-    <associate|footnr-1.4|<tuple|1.4|13>>
-    <associate|footnr-1.5|<tuple|1.5|?>>
+    <associate|footnr-1.3|<tuple|1.3|10>>
+    <associate|footnr-1.4|<tuple|1.4|10>>
+    <associate|footnr-1.5|<tuple|1.5|11>>
+    <associate|footnr-1.6|<tuple|1.6|13>>
     <associate|footnr-2.1|<tuple|2.1|20>>
-    <associate|footnr-2.10|<tuple|2.10|158>>
-    <associate|footnr-2.11|<tuple|2.11|158>>
-    <associate|footnr-2.12|<tuple|JSCS|?>>
-    <associate|footnr-2.2|<tuple|2.2|24>>
+    <associate|footnr-2.10|<tuple|2.10|97>>
+    <associate|footnr-2.11|<tuple|2.11|138>>
+    <associate|footnr-2.12|<tuple|2.12|156>>
+    <associate|footnr-2.13|<tuple|2.13|156>>
+    <associate|footnr-2.14|<tuple|JSCS|?>>
+    <associate|footnr-2.2|<tuple|2.2|23>>
     <associate|footnr-2.3|<tuple|2.3|24>>
-    <associate|footnr-2.4|<tuple|2.4|27>>
+    <associate|footnr-2.4|<tuple|2.4|26>>
     <associate|footnr-2.5|<tuple|2.5|28>>
-    <associate|footnr-2.6|<tuple|2.6|36>>
-    <associate|footnr-2.7|<tuple|2.7|37>>
-    <associate|footnr-2.8|<tuple|2.8|97>>
-    <associate|footnr-2.9|<tuple|2.9|140>>
-    <associate|footnr-A.1|<tuple|A.1|172>>
-    <associate|footnr-A.2|<tuple|A.2|172>>
-    <associate|getrefs-100+|<tuple|A.8|175>>
-    <associate|getrefs-34+|<tuple|A.7|175>>
-    <associate|getrefs-40+|<tuple|A.6|174>>
-    <associate|getrefs-60+|<tuple|A.5|173>>
+    <associate|footnr-2.6|<tuple|2.6|28>>
+    <associate|footnr-2.7|<tuple|2.7|36>>
+    <associate|footnr-2.8|<tuple|2.8|37>>
+    <associate|footnr-2.9|<tuple|2.9|38>>
+    <associate|footnr-A.1|<tuple|A.1|170>>
+    <associate|footnr-A.2|<tuple|A.2|170>>
+    <associate|getrefs-100+|<tuple|A.8|173>>
+    <associate|getrefs-34+|<tuple|A.7|173>>
+    <associate|getrefs-40+|<tuple|A.6|172>>
+    <associate|getrefs-60+|<tuple|A.5|171>>
     <associate|gorog-angol|<tuple|1.1|10>>
     <associate|greekcntr-Mt1:23|<tuple|2.1|25>>
     <associate|hegyi-beszed|<tuple|2.1.10|45>>
-    <associate|jaccard-pelda|<tuple|A.1|164>>
-    <associate|jn-idezetek|<tuple|2.4|131>>
+    <associate|jaccard-pelda|<tuple|A.1|162>>
+    <associate|jn-idezetek|<tuple|2.4|129>>
     <associate|megismerni-istent|<tuple|2.1.12|50>>
-    <associate|mennyei-kenyer|<tuple|2.4.4|137>>
-    <associate|minunique-Zsolt-82-5-6|<tuple|A.4|168>>
-    <associate|minunique-abcdef|<tuple|A.2|167>>
-    <associate|minunique-abcdef-rovid|<tuple|A.3|168>>
-    <associate|mit-mond-az-iras|<tuple|2.4.5|139>>
-    <associate|mozes-jezusrol-irt|<tuple|2.4.3|135>>
+    <associate|mennyei-kenyer|<tuple|2.4.4|135>>
+    <associate|minunique-Zsolt-82-5-6|<tuple|A.4|166>>
+    <associate|minunique-abcdef|<tuple|A.2|165>>
+    <associate|minunique-abcdef-rovid|<tuple|A.3|166>>
+    <associate|mit-mond-az-iras|<tuple|2.4.5|137>>
+    <associate|mozes-jezusrol-irt|<tuple|2.4.3|133>>
     <associate|mt-18-16|<tuple|2.4|72>>
     <associate|mt-idezetek|<tuple|2.1|96>>
     <associate|mt-lk-idezetek|<tuple|2.3|118>>
     <associate|mt-mk-idezetek|<tuple|2.2|98>>
     <associate|nazareti|<tuple|2.1.6|37>>
-    <associate|osz-evangeliumokban|<tuple|2.5|159>>
+    <associate|osz-evangeliumokban|<tuple|2.5|157>>
     <associate|peldazatok|<tuple|2.1.19|65>>
     <associate|qt-web-lookup|<tuple|1.1|12>>
     <associate|sinaiticus-mt-13-15|<tuple|2.3|64>>
@@ -22225,6 +22264,8 @@
 
       Benyik1996
 
+      Ruff2009
+
       SWORD
 
       RUF
@@ -22240,6 +22281,10 @@
       LeskovecRajamaranUllman2014
 
       Perry2013
+
+      RUF
+
+      Vanko2019
 
       Csia
 
@@ -22278,7 +22323,7 @@
       <tuple|normal|<\surround|<hidden-binding|<tuple>|2.3><with|font-series|<quote|bold>|ábra.>
       |>
         A Mt 13:15 a Codex Sinaiticus elektronikus verziójában a
-        <locus|<id|%5E58391C02A8-5E5833E07390>|<link|hyperlink|<id|%5E58391C02A8-5E5833E07390>|<url|https://codexsinaiticus.org/>>|<with|font-family|<quote|tt>|language|<quote|verbatim>|https://codexsinaiticus.org/>>
+        <locus|<id|%64E5B51D5AF8-64E5AFBCBA70>|<link|hyperlink|<id|%64E5B51D5AF8-64E5AFBCBA70>|<url|https://codexsinaiticus.org/>>|<with|font-family|<quote|tt>|language|<quote|verbatim>|https://codexsinaiticus.org/>>
         címen. A <with|font-shape|<quote|italic>|Transcription> részben (jobb
         oldalon) egy konkrét szóra duplán kattintva az
         <with|font-shape|<quote|italic>|Image> részben (bal oldalon) a kódex
