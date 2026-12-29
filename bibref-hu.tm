@@ -7793,7 +7793,13 @@
   (Isten Fiaként) hibátlanul idézi az Ószövetséget, teljes és pontos ismerete
   van mindenr®l. Így csak a szándékosság jöhet szóba. Ez arra utal, hogy
   Jézus esetleg teszteli hallgatóságát, olvasóit: vajon tényleg ismeritek az
-  Írást, vagy csak a \Rvárosi pletyka\Q-szint¶ verziójára emlékeztek?
+  Írást, vagy csak a \Rvárosi pletyka\Q-szint¶ verziójára emlékeztek? A Máté
+  15:9-10-ben ezt olvassuk: <with|font-shape|slanted|\REz a nép ajkával
+  tisztel engem, szíve azonban távol van t®lem. Pedig hiába tisztelnek engem,
+  ha tanításként emberi parancsolatokat tanítanak.\Q> Vagyis könnyen lehet,
+  hogy a \Rgy¶löld ellenségedet\Q parancsolat is ez a kategória: emberi
+  parancsolat, de semmi köze az Íráshoz. Megmondatott \U emberek által; de le
+  nem íratott \U az Atya által.
 
   Pál kés®bb azt is hozzáteszi, hogy a törvény nevel®nk Krisztusig (Gal
   3:24), vagyis Krisztusban valami jobbat, teljesebbet, az Atya gondolataihoz
@@ -7902,10 +7908,10 @@
   csatlakozik a Mesterhez, és ennek történetét eleveníti fel a 9.<strong|
   >fejezetben (9:9-13). Máté, a vámszed®, a Mester utasítására egy
   szempillantás alatt otthagyja jövedelmez® praxisát, és követi Jézust. A
-  valószín¶leg ezt a döntést követ® közös étkezésnél \U talán egy másik
-  vámszed®nél, talán éppen magánál Máténál (vö.<strong| >Mk 2:15) \U a
-  bámészkodó farizeusok szóvá teszik, hogy mi köze Jézusnak a b¶nösökhez, így
-  ehhez a megátalkodott vámszed®höz is.<subindex|Máté|9:13>
+  valószín¶leg ezt a döntést követ® közös étkezésnél \U ami minden bizonnyal
+  Máté saját házában történt (vö.<strong| >Mk 2:15, Lk 5:29) \U a bámészkodó
+  farizeusok szóvá teszik, hogy mi köze Jézusnak a b¶nösökhöz, így ehhez a
+  megátalkodott vámszed®höz is.<subindex|Máté|9:13>
 
   Jézus így felel:
 
@@ -22185,11 +22191,11 @@
     <associate|footnote-1.5|<tuple|1.5|11>>
     <associate|footnote-1.6|<tuple|1.6|13>>
     <associate|footnote-2.1|<tuple|2.1|20>>
-    <associate|footnote-2.10|<tuple|2.10|97>>
-    <associate|footnote-2.11|<tuple|2.11|138>>
-    <associate|footnote-2.12|<tuple|2.12|156>>
+    <associate|footnote-2.10|<tuple|2.10|43>>
+    <associate|footnote-2.11|<tuple|2.11|97>>
+    <associate|footnote-2.12|<tuple|2.12|138>>
     <associate|footnote-2.13|<tuple|2.13|156>>
-    <associate|footnote-2.14|<tuple|2.14|?>>
+    <associate|footnote-2.14|<tuple|2.14|156>>
     <associate|footnote-2.2|<tuple|2.2|23>>
     <associate|footnote-2.3|<tuple|2.3|24>>
     <associate|footnote-2.4|<tuple|2.4|26>>
@@ -22208,11 +22214,11 @@
     <associate|footnr-1.5|<tuple|1.5|11>>
     <associate|footnr-1.6|<tuple|1.6|13>>
     <associate|footnr-2.1|<tuple|2.1|20>>
-    <associate|footnr-2.10|<tuple|2.10|97>>
-    <associate|footnr-2.11|<tuple|2.11|138>>
-    <associate|footnr-2.12|<tuple|2.12|156>>
+    <associate|footnr-2.10|<tuple|2.10|43>>
+    <associate|footnr-2.11|<tuple|2.11|97>>
+    <associate|footnr-2.12|<tuple|2.12|138>>
     <associate|footnr-2.13|<tuple|2.13|156>>
-    <associate|footnr-2.14|<tuple|JSCS|?>>
+    <associate|footnr-2.14|<tuple|JSCS|156>>
     <associate|footnr-2.2|<tuple|2.2|23>>
     <associate|footnr-2.3|<tuple|2.3|24>>
     <associate|footnr-2.4|<tuple|2.4|26>>
@@ -22323,7 +22329,7 @@
       <tuple|normal|<\surround|<hidden-binding|<tuple>|2.3><with|font-series|<quote|bold>|ábra.>
       |>
         A Mt 13:15 a Codex Sinaiticus elektronikus verziójában a
-        <locus|<id|%64E5B51D5AF8-64E5AFBCBA70>|<link|hyperlink|<id|%64E5B51D5AF8-64E5AFBCBA70>|<url|https://codexsinaiticus.org/>>|<with|font-family|<quote|tt>|language|<quote|verbatim>|https://codexsinaiticus.org/>>
+        <locus|<id|%59BED10776B8-59BECBA6B2B0>|<link|hyperlink|<id|%59BED10776B8-59BECBA6B2B0>|<url|https://codexsinaiticus.org/>>|<with|font-family|<quote|tt>|language|<quote|verbatim>|https://codexsinaiticus.org/>>
         címen. A <with|font-shape|<quote|italic>|Transcription> részben (jobb
         oldalon) egy konkrét szóra duplán kattintva az
         <with|font-shape|<quote|italic>|Image> részben (bal oldalon) a kódex
