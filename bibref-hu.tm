@@ -12540,11 +12540,12 @@
     </unfolded-io>
   </session>
 
-  Nem célunk itt, hogy ezt a próféciát elemezzük. Jézus nem fogalmaz teljesen
-  világosan, így az sem egyértelm¶, hogy vajon egy közeli vagy egy távoli
-  eseményre gondol, ill.<strong| >hogy egy konkrét történelmi eseményr®l van
-  kizárólag szó vagy szellemi értelemben is lehet érteni mindezt.
-  Mindenesetre a Dániel 9:27-nek van történelmi, Krisztust megel®z®
+  Nem célunk itt, hogy ezt a próféciát elemezzük \U a kérdéskörnek óriási
+  irodalma van és a magyarázatok is nagyon sokfélék. Jézus nem fogalmaz
+  teljesen világosan, így az sem egyértelm¶, hogy vajon egy közeli vagy egy
+  távoli eseményre gondol, ill.<strong| >hogy egy konkrét történelmi
+  eseményr®l van kizárólag szó vagy szellemi értelemben is lehet érteni
+  mindezt. Mindenesetre a Dániel 9:27-nek van történelmi, Krisztust megel®z®
   értelmezése (melyben a Kr.<strong| >e.<strong| >2. században fellép®
   IV.<strong| >Antiokhosz Epiphanész király zsidóellenes uralmát lehet
   beazonosítani), de a Krisztust nem sokkal követ® események is szóba
@@ -18315,12 +18316,18 @@
     </unfolded-io>
   </session>
 
-  A szövegkörnyezet alapján (ha a többi lehet®séget is megvizsgáljak), mégis
+  A szövegkörnyezet alapján (ha a többi lehet®séget is megvizsgáljuk), mégis
   csak a Zsolt 107:5<subindex|Zsoltárok|107:5> t¶nik lehetséges forrásnak. (A
   magyar fordítás a Zsolt 22:16-ot jelöli meg forrásként:
   <with|font-shape|slanted|\RTorkom kiszáradt, mint a cserép, nyelvem az
   ínyemhez tapadt, a halál porába fektettél.\Q> Ez tartalmilag jobban
-  illeszkedik, de formailag kevésbé.) Az ehhez tartozó diagram:
+  illeszkedik, de formailag kevésbé.<\footnote>
+    Egy másik lehet®ség a Zsolt 69:22: <with|font-shape|slanted|\R\<ldots\>szomjúságomban
+    ecettel itattak.\Q> Tartalmilag mellette szól, hogy a 22.<strong|
+    >zsoltárral egyetemben a 69.<strong| >zsoltár szól részletesen el®re a
+    Messiás szenvedéseir®l. <with|font-shape|italic|(A teológiai lektor
+    megjegyzése.)>
+  </footnote>) Az ehhez tartozó diagram:
 
   <\session|bibref|default>
     <\unfolded-io>
@@ -18718,10 +18725,16 @@
   láthatóvá, ellen®rizhet®vé. Jézus a 11:25-26-ban egészen pontosan ezt
   mondja Mártának: <with|font-shape|slanted|\RÉn vagyok a feltámadás és az
   élet, aki hisz énbennem, ha meghal is, él; és aki él, és hisz énbennem, az
-  nem hal meg soha. Hiszed-e ezt?\Q> A feltámadás tehát nemcsak annyit
-  jelent, hogy valaki a halál megtapasztalása után újra él, hanem azt is,
-  hogy többé nem hal meg \U feltéve, hogy <with|font-shape|italic|Krisztusban
-  hisz>. János maga is meger®síti ezt a 20.<strong| >fejezet végén:
+  nem hal meg soha. Hiszed-e ezt?\Q><\footnote>
+    Az eredeti görög szöveg alapján pontosított fordításban a versek: \RÉn
+    vagyok a feltámadás és az élet, aki hisz énbennem, ha meghal is,
+    él<with|font-shape|italic|ni fog>; és aki él, és hisz énbennem, az nem
+    hal meg <with|font-shape|italic|örökre>.\Q <with|font-shape|italic|(A
+    teológiai lektor megjegyzése.)>
+  </footnote> A feltámadás tehát nemcsak annyit jelent, hogy valaki a halál
+  megtapasztalása után újra él, hanem azt is, hogy többé nem hal meg \U
+  feltéve, hogy <with|font-shape|italic|Krisztusban hisz>. János maga is
+  meger®síti ezt a 20.<strong| >fejezet végén:
   <with|font-shape|slanted|\REzek pedig azért írattak meg, hogy higgyétek:
   Jézus a Krisztus, az Isten Fia, és e hitben életetek legyen az ®
   nevében.\Q> (20:31)
@@ -20270,7 +20283,7 @@
   szövegeket tartalmaz. A legalább 35 karakter hosszú találatokból 123 db
   van, melyek 11-féle ószövetségi könyvet kötnek össze 12-féle újszövetségi
   könyvvel, ha nem számoljuk azt az egyetlen fals pozitív találatot, amelyet
-  az <index|Makkabuesok könyvei>1Makkabeusok 2:69-hez (\Raztán megáldotta
+  az <index|Makkabeusok könyvei>1Makkabeusok 2:69-hez (\Raztán megáldotta
   ®ket, és megtért atyáihoz\Q) talál az algoritmus:
 
   <\session|bibref|default>
@@ -22118,7 +22131,7 @@
     <associate|auto-344|<tuple|bibref-parancs|168>>
     <associate|auto-345|<tuple|A.5|168>>
     <associate|auto-346|<tuple|bibref-parancs|168>>
-    <associate|auto-347|<tuple|Makkabuesok könyvei|170>>
+    <associate|auto-347|<tuple|Makkabeusok könyvei|170>>
     <associate|auto-348|<tuple|A.5|171>>
     <associate|auto-349|<tuple|A.6|172>>
     <associate|auto-35|<tuple|Codex|25>>
@@ -22238,7 +22251,9 @@
     <associate|footnote-2.16|<tuple|2.16|155>>
     <associate|footnote-2.17|<tuple|2.17|?>>
     <associate|footnote-2.18|<tuple|2.18|?>>
+    <associate|footnote-2.19|<tuple|2.19|?>>
     <associate|footnote-2.2|<tuple|2.2|23>>
+    <associate|footnote-2.20|<tuple|2.20|?>>
     <associate|footnote-2.3|<tuple|2.3|24>>
     <associate|footnote-2.4|<tuple|2.4|26>>
     <associate|footnote-2.5|<tuple|2.5|28>>
@@ -22264,8 +22279,10 @@
     <associate|footnr-2.15|<tuple|2.15|155>>
     <associate|footnr-2.16|<tuple|2.16|155>>
     <associate|footnr-2.17|<tuple|2.17|?>>
-    <associate|footnr-2.18|<tuple|JSCS|?>>
+    <associate|footnr-2.18|<tuple|2.18|?>>
+    <associate|footnr-2.19|<tuple|2.19|?>>
     <associate|footnr-2.2|<tuple|2.2|23>>
+    <associate|footnr-2.20|<tuple|JSCS|?>>
     <associate|footnr-2.3|<tuple|2.3|24>>
     <associate|footnr-2.4|<tuple|2.4|26>>
     <associate|footnr-2.5|<tuple|2.5|28>>
